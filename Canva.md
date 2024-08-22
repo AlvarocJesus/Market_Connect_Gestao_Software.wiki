@@ -1,1 +1,1 @@
-![](https://github.com/AlvarocJesus/Market_Connect_Gestao_Software/blob/main/Template%20Canvas.pdf)
+![](https://github.com/AlvarocJesus/Market_Connect_Gestao_Software/blob/main/Canva.png)
