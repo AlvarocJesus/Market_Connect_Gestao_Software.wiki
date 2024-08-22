@@ -3,14 +3,14 @@ customizáveis, a partir de vários módulos. De modo, a permitir que pessoas se
 grande conhecimento técnico a criarem e gerenciarem seus negócios a partir da nossa 
 plataforma de forma online. 
 As ideias dos módulos gerais iniciais: 
-> • Cliente 
-> • Fornecedor 
-> • Produto 
-> • Pagamento 
+> • Cliente                    
+> • Fornecedor                    
+> • Produto                      
+> • Pagamento                     
 
 As ideias dos módulos específicos: 
-> • Agenda 
-> • Entrega 
+> • Agenda                 
+> • Entrega                         
 
 Justificativa: 
 Nosso objetivo seria facilitar a entrada de pequenas e microempresas no ramo digital, 
