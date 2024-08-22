@@ -2,3 +2,4 @@
 
 ***
 * [Sobre & Justificativa](https://github.com/AlvarocJesus/Market_Connect_Gestao_Software/wiki/Sobre-&-Justificativa)
+* [Canva](https://github.com/AlvarocJesus/Market_Connect_Gestao_Software/wiki/Canva)
