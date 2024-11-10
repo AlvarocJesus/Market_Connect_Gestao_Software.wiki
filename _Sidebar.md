@@ -1,6 +1,45 @@
-* [Equipe](https://github.com/AlvarocJesus/Market_Connect_Gestao_Software/wiki/Equipe)
+- [Equipe](https://github.com/AlvarocJesus/Market_Connect_Gestao_Software/wiki/Equipe)
 
-***
-* [Sobre & Justificativa](https://github.com/AlvarocJesus/Market_Connect_Gestao_Software/wiki/Sobre-&-Justificativa)
-* [Canva](https://github.com/AlvarocJesus/Market_Connect_Gestao_Software/wiki/Canva)
-* [Pesquisa de Reuso](https://github.com/AlvarocJesus/Market_Connect_Gestao_Software/wiki/Pesquisa-de-Reuso)
+---
+
+- [Sobre & Justificativa](https://github.com/AlvarocJesus/Market_Connect_Gestao_Software/wiki/Sobre-&-Justificativa)
+- [Canva](https://github.com/AlvarocJesus/Market_Connect_Gestao_Software/wiki/Canva)
+- [Pesquisa de Reuso](https://github.com/AlvarocJesus/Market_Connect_Gestao_Software/wiki/Pesquisa-de-Reuso)
+
+---
+
+# Fase de Planejamento do Projeto
+
+- [Plano de Gestão de Configuração de Software GCS]()
+- [Escopo de Projeto]()
+- [Estimativas de complexidade, esforço e custo]()
+
+---
+
+# Plano de Projeto
+
+- [Riscos de Projeto]()
+- [Orçamento e Quadro Kanban]()
+
+---
+
+# Monitoramento e Controle
+
+- [Monitoramento Quantitativo de Projeto]()
+- []()
+
+---
+
+# Plano de Garantia e Qualidade
+
+- [Plano de Garantia da Qualidade]()
+- [Revisao Tecnica]()
+- []()
+
+# Engenharia
+
+- [Requisitos de Domínio LPS]()
+- [Engenharia de Software Orientada a Serviços - Fase de Modelagem]()
+- [Engenharia de Software Orientada a Serviços: Fase de Análise]()
+- [Engenharia Orientada a Serviços - Fase Design]()
+- [Engenharia de Software Orientada a Serviço - Fase Construção e Gerenciamento]()
