@@ -1,4 +1,4 @@
-## 2.1 Coletar Requisitos do Projeto
+## Coletar Requisitos do Projeto
 HISTÓRIAS DE USUÁRIO
 
 | ID   | Descrição de Histórias                                                                                                                          |
@@ -48,7 +48,7 @@ REQUIISTOS NÃO FUNCIONAIS
 | RNF5 | MySQL            |
 | RNF6 | SSO              |
 
-## 2.2 Definir Escopo do Projeto 
+## Definir Escopo do Projeto 
 BACKLOG INICIAL DO PRODUTO
 
 | ID   | Descrição de Histórias                                                                                                                                             | Funcionalidades                                      | Priorização |
