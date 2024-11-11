@@ -18,7 +18,7 @@
 
 # Plano de Projeto
 
-- [Riscos de Projeto]()
+- [Riscos de Projeto] (https://github.com/AlvarocJesus/Market_Connect_Gestao_Software/wiki/Riscos-de-Projeto)
 - [Orçamento e Quadro Kanban]()
 
 ---
