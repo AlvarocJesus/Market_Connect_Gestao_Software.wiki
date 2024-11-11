@@ -11,7 +11,7 @@
 
 # Fase de Planejamento do Projeto
 
-- [Plano de Gestão de Configuração de Software GCS]()
+- [Plano de Gestão de Configuração de Software GCS](https://github.com/AlvarocJesus/Market_Connect_Gestao_Software/wiki/Plano-de-Gest%C3%A3o-de-Configura%C3%A7%C3%A3o-de-Software-GCS)
 - [Escopo de Projeto](https://github.com/AlvarocJesus/Market_Connect_Gestao_Software/wiki/Escopo-de-Projeto)
 - [Estimativas de complexidade, esforço e custo](https://github.com/AlvarocJesus/Market_Connect_Gestao_Software/wiki/Estimativas-de-complexidade,-esfor%C3%A7o-e-custo)
 
