@@ -26,7 +26,8 @@
 
 # Monitoramento e Controle
 
-- [Monitoramento Quantitativo de Projeto👀]()
+- [Monitoramento Qualitativo de Projeto👀]()
+- [Monitoramento Quantitativo de Projeto👀](https://github.com/AlvarocJesus/Market_Connect_Gestao_Software/wiki/Monitoramento-Quantitativo-de-Projeto)
 - []()
 
 ---
