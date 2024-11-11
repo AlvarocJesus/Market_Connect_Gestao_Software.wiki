@@ -1,6 +1,6 @@
 Neste projeto serão analisados e monitorados os seguintes riscos: 
 
-## 3.1 Identificação de Riscos  
+## Identificação de Riscos  
 | Id    | Descrição do Risco                   | Fonte do Risco |
 |-------|--------------------------------------|----------------|
 | RISK1 | Falta de dinheiro                    | Projeto       |
@@ -13,7 +13,7 @@ Neste projeto serão analisados e monitorados os seguintes riscos:
 | RISK8 | Fim do suporte de softwares de reuso | Tecnologia    |
 | RISK9 | Falta de monitoramento e controle    | Pessoas       |
 
-## 3.2 Análise Qualitativa 
+## Análise Qualitativa 
 | Id    | Risco                                       | Probabilidade | Impacto |
 |-------|---------------------------------------------|---------------|---------|
 | RISK1 | Falta de dinheiro                           | Alta          | Alto    |
@@ -26,8 +26,8 @@ Neste projeto serão analisados e monitorados os seguintes riscos:
 | RISK8 | Fim do suporte de softwares de reuso        | Baixa         | Alto    |
 | RISK9 | Falta de monitoramento e controle           | Baixa         | Médio   |
 
-## 3.3 Ações de Mitigação 
-### 3.3.1 Plano de redução de probabilidade de risco 
+## Ações de Mitigação 
+### Plano de redução de probabilidade de risco 
 | Id    | Risco                                         | Plano de Mitigação                                                             |
 |-------|-----------------------------------------------|-------------------------------------------------------------------------------|
 | RISK1 | Falta de dinheiro                             | Convencer investidores                                                        |
@@ -39,7 +39,7 @@ Neste projeto serão analisados e monitorados os seguintes riscos:
 | RISK7 | Problemas de infraestrutura                   | Monitoramento contínuo da infraestrutura, testes contínuos                    |
 | RISK8 | Fim do suporte de softwares de reuso          | Pesquisar softwares mais recentes para uso                                   |
 
-### 3.3.2 Plano de redução de impacto de risco 
+### Plano de redução de impacto de risco 
 | Id    | Risco                                         | Plano de Mitigação                                                                           |
 |-------|-----------------------------------------------|---------------------------------------------------------------------------------------------|
 | RISK1 | Falta de dinheiro                             | Reavaliar o orçamento do projeto                                                            |
@@ -51,7 +51,7 @@ Neste projeto serão analisados e monitorados os seguintes riscos:
 | RISK7 | Problemas de infraestrutura                   | Manter servidores de backup e máquinas reservas atualizadas                                 |
 | RISK8 | Fim do suporte de softwares de reuso          | Focar no uso de softwares mais comuns e amplamente utilizados                               |
 
-## 3.4 Ações de Contingência
+## Ações de Contingência
 | Id    | Risco                                       | Plano de Contingência                                                |
 |-------|---------------------------------------------|----------------------------------------------------------------------|
 | RISK1 | Falta de dinheiro                           | Encontrar novos investidores, revisar gastos                         |
