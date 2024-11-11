@@ -21,19 +21,21 @@ Esta pagina tem como objetivo documentar os processos, apresentar os modelos As 
 **Produto**
 | Nome da Tarefa                | Identificar-se                            |
 | ----------------------------- | ----------------------------------------- |
-| **Dados de Entrada**          | Usuário e senha                           |
-| **Detalhamento do passo a passo** | O usuário entra no sistema e insere seus dados de login |
-| **Dados de Saída**            | Solicitação do cadastro de produto        |
+| Dados de Entrada              | Usuário e senha                           |
+| Detalhamento do passo a passo | O usuário entra no sistema e insere seus dados de login |
+| Dados de Saída                | Solicitação do cadastro de produto        |
 
 | Nome da Tarefa                | Solicitação do cadastro de produto        |
-| **Dados de Entrada**          | Identificação do usuário                  |
-| **Detalhamento do passo a passo** | O usuário acessa a área de cadastro do produto |
-| **Dados de Saída**            | Cadastrar produto                         |
+| ----------------------------- | ----------------------------------------- |
+| Dados de Entrada              | Identificação do usuário                  |
+| Detalhamento do passo a passo | O usuário acessa a área de cadastro do produto |
+| Dados de Saída                | Cadastrar produto                         |
 
 | Nome da Tarefa                | Cadastrar produto                         |
-| **Dados de Entrada**          | Nome do produto, valor, quantidade, fornecedor |
-| **Detalhamento do passo a passo** | O usuário insere as características do produto |
-| **Dados de Saída**            | Gerenciar catálogo                        |
+| ----------------------------- | ----------------------------------------- |
+| Dados de Entrada              | Nome do produto, valor, quantidade, fornecedor |
+| Detalhamento do passo a passo | O usuário insere as características do produto |
+| Dados de Saída                | Gerenciar catálogo                        |
 
 ---
 
@@ -46,26 +48,31 @@ Esta pagina tem como objetivo documentar os processos, apresentar os modelos As 
 | Dados de Saída                | Processar pagamento, executar o serviço ou separar o produto para entrega |
 
 | Nome da Tarefa                | Separar o pedido para entrega             |
+| ----------------------------- | ----------------------------------------- |
 | **Dados de Entrada**          | Pedido recebido - Produto                 |
 | **Detalhamento do passo a passo** | Um cliente gera um pedido referente a um produto para entrega |
 | **Dados de Saída**            | Enviar pedido                             |
 
 | Nome da Tarefa                | Enviar pedido                             |
+| ----------------------------- | ----------------------------------------- |
 | Dados de Entrada              | Separar o pedido para entrega             |
 | Detalhamento do passo a passo | Produtos do pedido são coletados pela transportadora |
 | Dados de Saída                | Entregar pedido - Transportadora          |
 
 | Nome da Tarefa                | Entregar pedido                           |
+| ----------------------------- | ----------------------------------------- |
 | Dados de Entrada              | Enviar pedido - Usuário                   |
 | Detalhamento do passo a passo | Transportadora realiza a entrega      |
 | Dados de Saída                | Confirmação de entrega                    |
 
 | Nome da Tarefa                | Confirmação de entrega                    |
+| ----------------------------- | ----------------------------------------- |
 | Dados de Entrada              | Entregar pedido                           |
 | Detalhamento do passo a passo | Transportadora confirma a entrega     |
 | Dados de Saída               | Confirmação de entrega                    |
 
 | Nome da Tarefa                | Executar o serviço                        |
+| ----------------------------- | ----------------------------------------- |
 | Dados de Entrada         | Pedido recebido - Serviço                 |
 | Detalhamento do passo a passo | Um cliente gera um pedido referente a um serviço |
 | **Dados de Saída**            | Serviço efetuado                          |
