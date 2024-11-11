@@ -43,4 +43,4 @@
 - [Engenharia de Software Orientada a Serviços - Fase de Modelagem]()
 - [Engenharia de Software Orientada a Serviços: Fase de Análise](https://github.com/AlvarocJesus/Market_Connect_Gestao_Software/wiki/Engenharia-de-Software-Orientada-a-Servi%C3%A7os:-Fase-de-An%C3%A1lise)
 - [Engenharia Orientada a Serviços - Fase Design](https://github.com/AlvarocJesus/Market_Connect_Gestao_Software/wiki/Engenharia-Orientada-a-Servi%C3%A7os-%E2%80%90-Fase-Design)
-- [Engenharia de Software Orientada a Serviço - Fase Construção e Gerenciamento]()
+- [Engenharia de Software Orientada a Serviço - Fase Construção e Gerenciamento](https://github.com/AlvarocJesus/Market_Connect_Gestao_Software/wiki/Engenharia-de-Software-Orientada-a-Servi%C3%A7o-%E2%80%90-Fase-Constru%C3%A7%C3%A3o-e-Gerenciamento)
