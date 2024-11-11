@@ -12,7 +12,7 @@
 
 - [Plano de Gestão de Configuração de Software GCS]()
 - [Escopo de Projeto](https://github.com/AlvarocJesus/Market_Connect_Gestao_Software/wiki/Escopo-de-Projeto)
-- [Estimativas de complexidade, esforço e custo]()
+- [Estimativas de complexidade, esforço e custo](https://github.com/AlvarocJesus/Market_Connect_Gestao_Software/wiki/Estimativas-de-complexidade,-esfor%C3%A7o-e-custo)
 
 ---
 
