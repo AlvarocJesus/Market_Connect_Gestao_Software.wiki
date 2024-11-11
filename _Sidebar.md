@@ -34,7 +34,7 @@
 # Plano de Garantia e Qualidade
 
 - [Plano de Garantia da Qualidade✅](https://github.com/AlvarocJesus/Market_Connect_Gestao_Software/wiki/Plano-de-Garantia-da-Qualidade)
-- [Revisao Tecnica🔧]()
+- [Revisao Tecnica🔧](https://github.com/AlvarocJesus/Market_Connect_Gestao_Software/wiki/Revisao-T%C3%A9cnica)
 - []()
 
 # Engenharia
