@@ -22,6 +22,7 @@
 
 ## Análise de Requisitos de Domínio
 Neste item serão elaborados o diagrama de casos de uso e o modelo de features da LPS.
+![](https://github.com/AlvarocJesus/Market_Connect_Gestao_Software/blob/main/Plano%20de%20Projeto/Caso%20de%20uso.png)
 
 ## Modelo de Features 
 
