@@ -23,23 +23,21 @@ CRITÉRIOS DE ACEITE DAS HISTÓRIAS
 
 | ID   | Passos da História de Usuário                                                                                                                                       |
 |------|---------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| H1   | Entra no sistema, entra na área de cadastro de produto, insere os dados do produto.                                                                                |
-| H2   | Entra no sistema, entra na parte de edição de catálogo, altera as classificações dos produtos e salva.                                                             |
-| H3   | Entra no sistema, entra na área de edição do produto, podendo editar características do produto.                                                                   |
-| H4   | Na montagem do site, o cliente escolhe quais métodos de pagamento deseja aceitar em seu negócio.                                                                   |
-| H5   | Na montagem do site, o cliente pode modificar os módulos para que melhor se encaixem no seu processo de negócio.                                                   |
-| H6   | Quando um módulo precisar de correção, o cliente poderá realizar a correção ou solicitar uma correção do módulo.                                                   |
-| H7   | Entra no sistema, acessa a área de cadastro dos clientes, insere os dados essenciais para o cadastro.                                                              |
-| H8   | Entra no sistema, acessa a área de cadastro de fornecedores, visualizando o histórico de compras e os dados dos fornecedores.                                     |
-| H9   | Entra no sistema, acessa a área de agendamento e pode agendar um serviço solicitado pelo cliente.                                                                  |
-| H10  | Entra no site e, no momento da contratação de um serviço, o cliente pode escolher uma data disponível para agendamento.                                           |
-| H11  | Após a compra do produto no site, o sistema recebe o pedido com o endereço para onde enviar o produto.                                                             |
-| H12  | Entra no site, acessa a conta do usuário, vai na área de pedidos e escolhe a opção de acompanhar pedidos.                                                          |
-| H13  | Entra no site, acessa a conta do usuário, entra no histórico para visualizar o histórico de produtos comprados.                                                   |
-| H14  | Entra no site, no site entre em sua conta, em compras, entre no histórico de compras para ver as compras efetuadas anteriormente.
-|
-| H15  | Entra no site, entre em sua conta, em pedidos, entre em gerenciar pedidos, selecione “ver NF-e” do pedido respectivo.
-|
+| H1   | Entra no sistema, entra na área de cadastro de produto, insere os dados do produto.                                              |
+| H2   | Entra no sistema, entra na parte de edição de catálogo, altera as classificações dos produtos e salva.                           |
+| H3   | Entra no sistema, entra na área de edição do produto, podendo editar características do produto.                                 |
+| H4   | Na montagem do site, o cliente escolhe quais métodos de pagamento deseja aceitar em seu negócio.                                 |
+| H5   | Na montagem do site, o cliente pode modificar os módulos para que melhor se encaixem no seu processo de negócio.                 |
+| H6   | Quando um módulo precisar de correção, o cliente poderá realizar a correção ou solicitar uma correção do módulo.                 |
+| H7   | Entra no sistema, acessa a área de cadastro dos clientes, insere os dados essenciais para o cadastro.                            |
+| H8   | Entra no sistema, acessa a área de cadastro de fornecedores, visualizando o histórico de compras e os dados dos fornecedores.    |
+| H9   | Entra no sistema, acessa a área de agendamento e pode agendar um serviço solicitado pelo cliente.                                |
+| H10  | Entra no site e, no momento da contratação de um serviço, o cliente pode escolher uma data disponível para agendamento.          |
+| H11  | Após a compra do produto no site, o sistema recebe o pedido com o endereço para onde enviar o produto.                           |
+| H12  | Entra no site, acessa a conta do usuário, vai na área de pedidos e escolhe a opção de acompanhar pedidos.                        |
+| H13  | Entra no site, acessa a conta do usuário, entra no histórico para visualizar o histórico de produtos comprados.                  |
+| H14  | Entra no site, no site entre em sua conta, em compras, entre no histórico de compras para ver as compras efetuadas anteriormente.|
+| H15  | Entra no site, entre em sua conta, em pedidos, entre em gerenciar pedidos, selecione “ver NF-e” do pedido respectivo.            |
 
 REQUIISTOS NÃO FUNCIONAIS 
 
