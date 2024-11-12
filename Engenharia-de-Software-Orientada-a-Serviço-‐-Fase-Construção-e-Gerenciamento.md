@@ -70,7 +70,7 @@ Ação Corretiva 4: Utilizar o Backup <br>
 
 Tem por objetivo monitorar o desempenho dos processos de negócio, avaliando as seguintes métricas
 
-Métrica de Negócio 1: <br>
-Métrica de Negócio 2: <br>
-Métrica de Negócio 3: <br>
-Métrica de Negócio 4:
+Métrica de Negócio 1: Análise de tempo de ciclo <br>
+Métrica de Negócio 2: Taxa de Conformidade com SLA <br>
+Métrica de Negócio 3: Taxa de Erros e Re-trabalho <br>
+Métrica de Negócio 4: Taxa de Conclusão de Processos
