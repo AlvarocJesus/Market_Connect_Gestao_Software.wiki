@@ -82,7 +82,12 @@ Esta pagina tem como objetivo documentar os processos, apresentar os modelos As 
 #### 1.3 Diagrama de Casos de Uso
 
 - **1.3.1 Pedido**
+
+![](https://github.com/AlvarocJesus/Market_Connect_Gestao_Software/blob/main/Engenharia/UCS_Pedido_Modelagem.png)
+
 - **1.3.2 Produto**
+
+![](https://github.com/AlvarocJesus/Market_Connect_Gestao_Software/blob/main/Engenharia/UCS_Produto_Modelagem.png)
 
 ---
 
